@@ -46,5 +46,10 @@ class Course_info:
         print(f"My course is {self.courseName}, of duration {self.duration} years at {self.collegeName}")
 
 
-c1 = Course_info("IT-Enng", 4)
+c1 = Course_info("IT-Enng", 5)
+c2 = Course_info("ME-AIML", 2)
+c3 = Course_info("BE-civil", 4)
+
 c1.ShowInfo()
+c2.ShowInfo()
+c3.ShowInfo()
