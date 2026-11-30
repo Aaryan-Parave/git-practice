@@ -1,0 +1,50 @@
+import math
+
+# class person:
+#     dept = "IT"
+#     def __init__(self,name,age,id):
+#         self.name = name
+#         self.age = age
+#         self.id = id
+
+#     def  getId(self):
+#         return self.id
+
+# p1 = person("Pranav",20,13)
+
+# print(p1.name)
+# print(p1.age)
+
+# print(p1.getId())
+# print(p1.dept)
+
+
+# class circle:
+#     def __init__(self, radius):
+#         self.radius = radius
+
+#     def getArea(self):
+#         return (math.pi * (self.radius ** 2))
+
+#     def getPerimeter(self):
+#         return 2 * math.pi * self.radius
+
+# radius = int(input("Enter the Radius: "))
+# c1 = circle(radius)
+
+# print(f"The are of the circle : {c1.getArea():.2f}")
+# print(f"The Perimeter of the circle : {c1.getPerimeter():.2f}")
+
+class Course_info:
+    collegeName = "S.C.O.E. Kharghar, navi mumbai"
+
+    def __init__(self, courseName, duration):
+        self.courseName = courseName
+        self.duration = duration
+
+    def ShowInfo(self):
+        print(f"My course is {self.courseName}, of duration {self.duration} years at {self.collegeName}")
+
+
+c1 = Course_info("IT-Enng", 4)
+c1.ShowInfo()
