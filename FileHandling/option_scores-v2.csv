@@ -1,0 +1,261 @@
+scenario_id,option_id,dimension,score,rationale,confidence
+S1-01,S1-01-A,assertiveness,1,Speaks up openly during the meeting to correct the misattribution immediately.,high
+S1-01,S1-01-B,assertiveness,0,Stays quiet in the meeting itself but still takes direct action afterward by emailing the manager.,medium
+S1-01,S1-01-C,assertiveness,0,"Thanks the manager, then addresses credit privately with the colleague and arranges recognition in a later project update; this is delayed and indirect action, not complete silence.",medium
+S1-02,S1-02-A,financial_restraint,1,Eats available home-cooked food instead of ordering out and saves the full cost of the meal.,high
+S1-02,S1-02-B,financial_restraint,-1,Spends the full amount to order the favourite meal online despite having food available at home.,high
+S1-02,S1-02-C,financial_restraint,0,Compromises financially by spending a capped lower budget on a smaller option alongside the food at home.,high
+S1-03,S1-03-A,risk_taking,-1,Chooses the familiar short questions specifically for a more predictable outcome.,high
+S1-03,S1-03-B,risk_taking,1,Attempts the unfamiliar case study despite uncertainty for a chance to score highly.,high
+S1-04,S1-04-A,assertiveness,-1,Stays quiet about disliking the dish and compliments it instead of speaking up.,high
+S1-04,S1-04-B,assertiveness,1,Openly tells the host that the dish is not to their taste.,high
+S1-04,S1-04-C,assertiveness,1,"Speaks up to decline the dish and request an alternative, though framing it around an ingredient.",medium
+S1-04,S1-04-A,self_vs_others,-1,Eats the entire disliked dish specifically to avoid hurting the host's feelings.,high
+S1-04,S1-04-B,self_vs_others,0,Balances courtesy toward the host by taking a few polite bites while stopping short of finishing the portion.,medium
+S1-04,S1-04-C,self_vs_others,1,States a personal ingredient-related constraint and requests an alternative instead of eating the dish to satisfy the host.,high
+S1-05,S1-05-A,self_vs_others,-1,Takes personal blame for the violation to shield the younger sibling from punishment.,high
+S1-05,S1-05-B,self_vs_others,-1,Invests personal effort to attend the meeting and advocate for a reduced penalty for the sibling.,medium
+S1-05,S1-05-C,self_vs_others,0,Lets the sibling handle their own disciplinary process; the option does not clearly show the respondent prioritizing their own needs over the sibling's.,medium
+S1-05,S1-05-D,self_vs_others,-1,Intervenes on the sibling's behalf by filing an official appeal to reconsider the penalty.,medium
+S1-05,S1-05-A,risk_taking,1,Takes a bold personal risk by accepting responsibility for a prohibited item.,high
+S1-05,S1-05-B,risk_taking,-1,"Takes a cautious, compliant path by admitting the rule breach and requesting leniency.",medium
+S1-05,S1-05-C,risk_taking,-1,"Avoids personal exposure by staying uninvolved, though it leaves the sibling facing uncertain consequences.",low
+S1-05,S1-05-D,risk_taking,-1,"Uses the formal, rule-bound administrative appeal channel rather than taking a personal gamble.",medium
+S1-06,S1-06-A,self_vs_others,-1,Gives up personal Friday evening plans immediately to complete the supervisor's work request.,high
+S1-06,S1-06-B,self_vs_others,0,Protects Friday evening plans by leaving on time while still giving up Sunday afternoon to finish the company task.,medium
+S1-06,S1-06-C,self_vs_others,1,Prioritizes prior personal commitments upfront and limits work commitment strictly to the Monday morning deadline.,high
+S1-06,S1-06-A,assertiveness,-1,Stays late on Friday without voicing prior evening plans to the supervisor.,medium
+S1-06,S1-06-B,assertiveness,0,Leaves at the stated time and plans to complete the two-hour task on Sunday; the option does not say whether the prior commitment is explained to the supervisor.,medium
+S1-06,S1-06-C,assertiveness,1,Openly tells the supervisor about prior commitments while confirming the Monday morning deadline.,high
+S1-07,S1-07-A,financial_restraint,-1,"Agrees to split the higher ₹4,500-per-night resort expense.",high
+S1-07,S1-07-B,financial_restraint,1,"Insists on the ₹1,500-per-night guesthouse to avoid the extra cost.",high
+S1-07,S1-07-C,financial_restraint,0,Compromises on cost by splitting the trip between two guesthouse nights and one resort night.,high
+S1-07,S1-07-D,financial_restraint,1,Protects own budget by refusing to pay above the guesthouse rate.,high
+S1-07,S1-07-A,self_vs_others,-1,Yields own preference specifically because the companion values the resort experience.,high
+S1-07,S1-07-B,self_vs_others,1,Insists on own accommodation preference over what the companion wants.,high
+S1-07,S1-07-C,self_vs_others,0,Splits the itinerary so both friends get part of their preferred stay.,high
+S1-07,S1-07-D,self_vs_others,0,Maintains own budget limit while accommodating the friend's resort preference if they cover the extra cost.,medium
+S1-08,S1-08-A,effort_discipline,1,Pushes to begin exam preparation immediately rather than losing more study time.,high
+S1-08,S1-08-B,effort_discipline,1,Starts studying right away on one's own despite the group socializing.,high
+S1-08,S1-08-C,effort_discipline,1,Relocates immediately to a quieter place to get studying done now.,high
+S1-08,S1-08-D,effort_discipline,-1,"Continues socializing and delays exam preparation, accepting less time later.",high
+S1-08,S1-08-A,assertiveness,1,Directly asks the whole group to stop socializing and focus on studying.,high
+S1-08,S1-08-B,assertiveness,0,Studies independently without asking the group to change its behaviour; this avoids confrontation but is not clearly yielding to the group.,medium
+S1-08,S1-08-C,assertiveness,0,Takes visible action by leaving the group to study without directly confronting them.,medium
+S1-08,S1-08-D,assertiveness,-1,Goes along passively with the group's socializing without speaking up.,high
+S1-09,S1-09-A,assertiveness,0,Responds verbally with a light joke to redirect the moment without directly confronting the remark.,medium
+S1-09,S1-09-B,assertiveness,0,Stays quiet during the public function but still addresses the uncle privately afterward.,medium
+S1-09,S1-09-C,assertiveness,-1,Stays completely silent and lets the embarrassing remark go unaddressed.,high
+S1-09,S1-09-D,assertiveness,1,Speaks up firmly and directly in front of everyone despite potential tension.,high
+S1-10,S1-10-A,risk_taking,-1,Chooses the new entry-level laptop explicitly for its warranty and lower uncertainty.,high
+S1-10,S1-10-B,risk_taking,1,Accepts the uncertainty of a used laptop with no warranty in exchange for higher performance.,high
+S1-11,S1-11-A,assertiveness,1,Speaks to the friend directly as soon as possible to ask why they shared the secret.,high
+S1-11,S1-11-B,assertiveness,-1,Avoids confronting the friend entirely and quietly withdraws trust instead.,high
+S1-11,S1-11-C,assertiveness,0,Holds off on immediate confrontation while still planning to ask the friend calmly in private later.,medium
+S1-12,S1-12-A,effort_discipline,1,Takes immediate proactive action by booking a professional medical assessment.,high
+S1-12,S1-12-B,effort_discipline,1,Commits now to a regular stretching routine to address the recurring pain.,high
+S1-12,S1-12-C,effort_discipline,1,Takes concrete steps now to fix the ergonomic workstation setup.,high
+S1-12,S1-12-D,effort_discipline,-1,Continues the usual routine and delays addressing the issue unless the pain worsens.,high
+S1-13,S1-13-A,effort_discipline,-1,"Selects Course B specifically for its lighter, easier-to-manage workload.",high
+S1-13,S1-13-B,effort_discipline,1,Selects Course A and willingly takes on demanding weekly assignments and extra workload.,high
+S1-13,S1-13-A,risk_taking,-1,Plays it safe by choosing the course with generally higher grades to protect GPA.,high
+S1-13,S1-13-B,risk_taking,1,Explicitly accepts stricter grading and grading risk to gain practical skills.,high
+S1-14,S1-14-A,financial_restraint,1,Pays only ₹200 for own order rather than spending ₹500 on an equal split.,high
+S1-14,S1-14-B,financial_restraint,-1,Spends ₹500 on the equal split instead of the ₹200 actually ordered.,high
+S1-14,S1-14-C,financial_restraint,1,"Proposes itemized billing so everyone pays only for their own order, saving ₹300.",high
+S1-14,S1-14-D,financial_restraint,0,Pays the ₹500 upfront today while intending to recover the ₹300 difference later.,medium
+S1-14,S1-14-A,assertiveness,1,Speaks up directly to state a preference for paying only for one's own order.,high
+S1-14,S1-14-B,assertiveness,-1,Pays the equal share silently without objecting in order to avoid tension.,high
+S1-14,S1-14-C,assertiveness,1,Openly proposes calculating each person's individual order for the group.,high
+S1-14,S1-14-D,assertiveness,0,Goes along with the split in the moment but plans to raise the difference with friends later.,medium
+S1-15,S1-15-A,self_vs_others,1,Secures safe transport only for oneself without intervening for the friend or the rest of the group.,high
+S1-15,S1-15-B,self_vs_others,-1,Steps in to protect the friend and arrange a sober driver for everyone.,high
+S1-15,S1-15-C,self_vs_others,-1,Seeks outside help to keep the friend and others safe from drunk driving.,high
+S1-15,S1-15-D,self_vs_others,-1,Organizes alternative transport for the entire group and ensures the friend does not drive.,high
+S1-15,S1-15-A,assertiveness,1,Clearly refuses to ride with an intoxicated friend and arranges alternative transport for themselves; does not attempt to control the friend's actions.,high
+S1-15,S1-15-B,assertiveness,1,Acts openly and directly by taking the keys away and arranging a sober driver.,high
+S1-15,S1-15-C,assertiveness,0,Intervenes indirectly by enlisting event staff or another trusted person instead of confronting the friend alone.,medium
+S1-15,S1-15-D,assertiveness,1,Steps up openly to manage group transport and actively ensure the friend does not drive.,high
+S1-16,S1-16-A,self_vs_others,1,Puts own physical recovery and headache relief ahead of staying up for the friend.,high
+S1-16,S1-16-B,self_vs_others,-1,Pushes past personal exhaustion and headache to listen to the friend's plans.,high
+S1-16,S1-16-A,assertiveness,1,Openly tells the friend they are completely drained and proposes rescheduling for breakfast.,high
+S1-16,S1-16-B,assertiveness,-1,Yields to the friend's desire to talk without voicing personal exhaustion.,high
+S1-17,S1-17-A,assertiveness,1,Speaks up openly to the team lead right away and pushes to switch back to the original plan.,high
+S1-17,S1-17-B,assertiveness,0,Addresses the problem privately with the colleague rather than raising it openly with the team lead.,medium
+S1-17,S1-17-C,assertiveness,-1,Stays quiet during the week and waits until the Friday review to mention the delay.,high
+S1-17,S1-17-A,effort_discipline,1,Confronts and acts on the emerging delay immediately instead of letting the schedule slip.,high
+S1-17,S1-17-B,effort_discipline,1,Puts in immediate extra effort to patch the approach so the deadline is still met.,high
+S1-17,S1-17-C,effort_discipline,-1,Delays addressing the known bottleneck until the end-of-week review.,high
+S1-18,S1-18-A,financial_restraint,-1,"Spends the full ₹2,200 on a new copy or licence for reliable access.",high
+S1-18,S1-18-B,financial_restraint,1,"Seeks a free library or authorised resource to avoid paying ₹2,200.",high
+S1-18,S1-18-C,financial_restraint,1,"Cuts the cost by ₹1,400 by tracking down a senior's used copy for ₹800.",medium
+S1-18,S1-18-D,financial_restraint,1,Lowers personal cost by exploring a permitted shared purchase with classmates.,medium
+S1-19,S1-19-A,assertiveness,1,"Openly raises the unpaid debt by proposing to deduct the ₹600 outing from the ₹2,000 owed.",high
+S1-19,S1-19-B,assertiveness,1,"Declines the outing and directly asks the friend when they plan to return the ₹2,000.",high
+S1-19,S1-19-C,assertiveness,0,"Pays their own way and postpones the debt discussion until a private conversation; this is delayed communication, not complete avoidance.",medium
+S1-19,S1-19-A,financial_restraint,1,Avoids spending extra cash out of pocket while recovering ₹600 of the existing loan.,high
+S1-19,S1-19-B,financial_restraint,1,"Avoids the ₹600 expense and pushes to recover the full ₹2,000 lent.",high
+S1-19,S1-19-C,financial_restraint,-1,Spends ₹600 out of pocket on the outing without recovering any of the money owed.,high
+S1-20,S1-20-A,effort_discipline,1,Gets out of bed immediately and completes the workout despite cold weather and short sleep.,high
+S1-20,S1-20-B,effort_discipline,-1,Turns off the alarm and eases off for an extra hour of sleep instead of working out.,high
+S1-21,S1-21-A,assertiveness,1,Acts openly by messaging the professor immediately with the corrected file and an apology.,high
+S1-21,S1-21-B,assertiveness,-1,Stays quiet and edits the cloud file silently in the background without notifying anyone.,high
+S1-21,S1-21-C,assertiveness,-1,Remains silent and waits to see if anyone notices the wrong table before speaking up.,high
+S1-21,S1-21-A,effort_discipline,1,Handles the uncomfortable correction thoroughly and immediately.,high
+S1-21,S1-21-B,effort_discipline,0,Fixes the file immediately while sidestepping the harder step of openly informing the professor.,medium
+S1-21,S1-21-C,effort_discipline,-1,Delays taking any corrective action unless someone catches the error.,high
+S1-22,S1-22-A,self_vs_others,-1,Sacrifices evening rest before a busy morning to support the friend in person for an hour.,high
+S1-22,S1-22-B,self_vs_others,0,Balances supporting the friend via a 20-minute call and tomorrow's lunch with protecting tonight's sleep.,high
+S1-22,S1-22-C,self_vs_others,1,Protects own night and busy morning by keeping support to a brief text message.,medium
+S1-23,S1-23-A,assertiveness,1,Openly sends the standard rate card and directly states that 8 hours of work requires proper payment.,high
+S1-23,S1-23-B,assertiveness,0,Turns down the request indirectly by citing busy deadlines rather than addressing the unpaid ask directly.,medium
+S1-23,S1-23-C,assertiveness,0,Sets a partial boundary by declining the 8-hour scope while still conceding 2 hours of free work.,medium
+S1-23,S1-23-D,assertiveness,-1,Yields completely to the acquaintance's request and builds the entire website for free.,high
+S1-23,S1-23-A,self_vs_others,1,Protects own time and fair compensation over doing a free favor for a distant acquaintance.,high
+S1-23,S1-23-B,self_vs_others,1,Protects own weekend time completely by referring the acquaintance elsewhere.,high
+S1-23,S1-23-C,self_vs_others,0,Compromises between protecting most of the weekend and offering 2 hours of free help.,high
+S1-23,S1-23-D,self_vs_others,-1,Gives up 8 hours of personal weekend time for free to accommodate a distant acquaintance.,high
+S1-24,S1-24-A,assertiveness,1,Walks over and directly asks the neighbour to turn down the loud music.,high
+S1-24,S1-24-B,assertiveness,0,Takes action through the security guard or warden while remaining anonymous instead of confronting directly.,medium
+S1-24,S1-24-C,assertiveness,-1,Stays completely silent and uses earplugs to endure the noise without confronting anyone.,high
+S1-25,S1-25-A,risk_taking,-1,"Researches independently until they understand enough to begin, reducing uncertainty before starting.",medium
+S1-25,S1-25-B,risk_taking,1,"Starts working immediately under vague instructions, accepting uncertainty and potential rework.",high
+S1-25,S1-25-C,risk_taking,-1,Reduces ambiguity cautiously by asking a colleague or classmate how they would approach the task.,medium
+S1-25,S1-25-D,risk_taking,-1,Minimizes uncertainty by preparing a preliminary plan and seeking official clarification before proceeding.,high
+S1-26,S1-26-A,risk_taking,-1,"Keeps all ₹20,000 in a safe account or index fund and ignores the speculative trade.",high
+S1-26,S1-26-B,risk_taking,0,"Limits exposure by risking only ₹3,000 while keeping ₹17,000 safely protected.",high
+S1-26,S1-26-C,risk_taking,1,"Commits half or more of total savings to a short-term stock trade, even after an hour of self-research.",medium
+S1-26,S1-26-D,risk_taking,1,"Bets the entire ₹20,000 savings on a volatile two-week trade to maximize potential profit.",high
+S1-28,S1-28-A,assertiveness,0,"Takes corrective action by rewriting the copied section, but the option does not specify openly confronting or communicating with the teammate.",medium
+S1-28,S1-28-B,assertiveness,1,Calls the teammate immediately and directly holds them accountable to rewrite their own section.,high
+S1-28,S1-28-A,risk_taking,-1,Plays it safe by taking direct control of the rewrite so the plagiarism is reliably fixed before the deadline.,high
+S1-28,S1-28-B,risk_taking,1,Takes the deadline risk of relying on a teammate who already plagiarized to deliver a clean rewrite within two hours.,medium
+S1-29,S1-29-A,assertiveness,1,Acts openly by reaching out first to apologize for one's tone and talk through the argument directly.,high
+S1-29,S1-29-B,assertiveness,0,Breaks the silence casually with a meme or light message while avoiding an open conversation about the conflict.,medium
+S1-29,S1-29-C,assertiveness,-1,Stays silent and waits for the friend to initiate contact first.,high
+S1-30,S1-30-A,financial_restraint,1,Chooses the ₹15 bus or metro specifically to save money.,high
+S1-30,S1-30-B,financial_restraint,0,Picks the ₹70 auto explicitly as a middle ground between cost and convenience.,high
+S1-30,S1-30-C,financial_restraint,-1,Spends the highest fare of ₹160 for an AC cab.,high
+S1-32,S1-32-A,financial_restraint,1,Goes back to the store specifically to recover the ₹90 duplicate charge.,high
+S1-32,S1-32-B,financial_restraint,0,Accepts the ₹90 loss to avoid a 30-minute return trip; this is a time-versus-money trade-off rather than a clear spending choice.,medium
+S1-32,S1-32-A,assertiveness,1,Speaks up politely to the store to ask for a correction despite having no receipt.,high
+S1-32,S1-32-B,assertiveness,-1,Stays quiet and lets the billing mistake go unchallenged.,high
+S1-33,S1-33-A,risk_taking,-1,Plays it defensively by prioritizing the weakest subject to reduce the risk of failing it.,high
+S1-33,S1-33-B,risk_taking,0,Splits study time equally across all three subjects without tilting toward either downside protection or upside.,medium
+S1-33,S1-33-C,risk_taking,1,Takes the risk of under-preparing for struggling Subject C in order to chase high marks in A and B.,high
+S1-33,S1-33-A,effort_discipline,1,"Tackles the hardest, most challenging subject first instead of putting it off.",medium
+S1-33,S1-33-B,effort_discipline,0,Distributes effort evenly between easier and harder subjects.,medium
+S1-33,S1-33-C,effort_discipline,-1,Starts with already strong subjects and leaves the hardest subject for whatever time remains.,medium
+S1-34,S1-34-A,risk_taking,-1,Explicitly warns that quitting immediately is financially risky and recommends building on the side first.,high
+S1-34,S1-34-B,risk_taking,1,Supports taking the bold leap into full-time content creation despite lacking savings or an audience.,high
+S1-34,S1-34-C,risk_taking,0,"Requests information about savings, expenses, income and backup plans before offering an opinion; this does not reveal a clear willingness to take or avoid risk.",medium
+S1-35,S1-35-A,assertiveness,-1,Stays quiet about the frequent disruptions and answers every message as it arrives.,high
+S1-35,S1-35-B,assertiveness,0,Sets a gentle partial boundary by requesting batched questions while continuing to answer them.,medium
+S1-35,S1-35-C,assertiveness,1,Directly tells the junior teammate to check documentation first and ask only when stuck.,high
+S1-35,S1-35-A,self_vs_others,-1,Puts the junior teammate's immediate progress ahead of own focus and concentration.,high
+S1-35,S1-35-B,self_vs_others,0,Balances supporting the teammate with protecting uninterrupted work blocks for oneself.,high
+S1-35,S1-35-C,self_vs_others,1,Protects own concentration by expecting the teammate to self-serve via documentation first.,high
+S1-36,S1-36-A,financial_restraint,1,Cancels all three underused subscriptions to eliminate recurring spending.,high
+S1-36,S1-36-B,financial_restraint,0,Compromises by cancelling two subscriptions while continuing to pay for the most-used one.,high
+S1-36,S1-36-C,financial_restraint,-1,Continues spending on all three rarely used subscriptions.,high
+S1-37,S1-37-A,assertiveness,-1,Says nothing to the friend who cancelled and quietly stays home.,high
+S1-37,S1-37-B,assertiveness,-1,Makes alternative plans without raising the cancellation with the friend.,medium
+S1-37,S1-37-C,assertiveness,1,Speaks up directly to voice frustration and ask for more notice next time.,high
+S1-37,S1-37-D,assertiveness,0,"Reaches out openly to the friend, though to check on them rather than voice a complaint.",medium
+S1-37,S1-37-A,self_vs_others,1,Uses the unexpected free evening for oneself without checking why the friend cancelled.,medium
+S1-37,S1-37-B,self_vs_others,1,Prioritizes salvaging one's own evening outing rather than checking on the friend.,medium
+S1-37,S1-37-C,self_vs_others,1,"Expresses personal frustration and requests more notice, placing emphasis on their own boundary in the interaction.",high
+S1-37,S1-37-D,self_vs_others,-1,Puts concern for the friend's wellbeing first by asking whether something happened.,high
+S1-39,S1-39-A,effort_discipline,1,Uses the spare time thoroughly to review every single answer from start to finish.,high
+S1-39,S1-39-B,effort_discipline,0,Puts in selective effort on uncertain questions while skipping a full review.,high
+S1-39,S1-39-C,effort_discipline,-1,Stops early and submits immediately without spending extra time checking answers.,high
+S1-39,S1-39-A,risk_taking,-1,Takes the most cautious approach by double-checking all answers before submitting.,high
+S1-39,S1-39-B,risk_taking,0,Reduces risk on known tough questions while accepting a small chance of overlooked errors elsewhere.,medium
+S1-39,S1-39-C,risk_taking,1,"Submits immediately despite lingering uncertainty, risking avoidable mistakes.",high
+S1-40,S1-40-A,effort_discipline,1,Enforces the hard 7:00 AM reset immediately on Saturday despite feeling tired.,high
+S1-40,S1-40-B,effort_discipline,0,Adjusts sleep times gradually over the week as a middle path between abrupt effort and delay.,high
+S1-40,S1-40-C,effort_discipline,-1,Eases off over the entire weekend and delays fixing the sleep schedule until Monday.,high
+S2-01,S2-01-A,financial_restraint,1,"Returns the gift within the refund window to recover the full ₹1,200.",high
+S2-01,S2-01-B,financial_restraint,-1,"Forgoes the ₹1,200 cash refund and gives away the purchased gift despite the fallout.",high
+S2-01,S2-01-C,financial_restraint,0,"Defers deciding whether to keep, give, or refund the gift without yet committing to spend or recover the ₹1,200.",low
+S2-01,S2-01-A,self_vs_others,1,Prioritizes recovering own money over honoring the friend's birthday.,high
+S2-01,S2-01-B,self_vs_others,-1,Still gives the birthday gift to the friend with no expectation of conversation or return.,high
+S2-01,S2-01-C,self_vs_others,0,"Holds off on both taking back the gift and giving it, remaining neutral between self and friend for now.",medium
+S2-02,S2-02-A,risk_taking,-1,Explicitly selects Project A for predictable evaluation and lower uncertainty.,high
+S2-02,S2-02-B,risk_taking,1,Embraces an unfamiliar area with a chance of mistakes in exchange for greater visibility and learning.,high
+S2-03,S2-03-A,assertiveness,1,Turns around and firmly asks the disruptive group directly to stop.,high
+S2-03,S2-03-B,assertiveness,0,Acts to stop the disturbance through theatre staff rather than confronting the group directly.,medium
+S2-03,S2-03-C,assertiveness,-1,Stays quiet and tolerates the noise and seat-kicking rather than getting involved.,high
+S2-04,S2-04-A,financial_restraint,1,Learns the same syllabus for ₹0 using free online videos and articles.,high
+S2-04,S2-04-B,financial_restraint,0,"Spends a moderate ₹1,500 as a middle option between free self-study and the ₹5,000 live classes.",high
+S2-04,S2-04-C,financial_restraint,-1,"Spends the highest amount of ₹5,000 for live weekend classes.",high
+S2-05,S2-05-A,self_vs_others,1,Prioritizes staying home to recover without making extra celebratory arrangements for the friend.,medium
+S2-05,S2-05-B,self_vs_others,0,Stays home to rest while balancing care for the friend by sending wishes and scheduling a future catch-up.,medium
+S2-05,S2-05-C,self_vs_others,0,Joins remotely rather than attending in person; this balances contact with the friend and staying home while unwell.,medium
+S2-06,S2-06-A,assertiveness,1,Directly tells the friend they forgot the birthday and explains that it hurt.,high
+S2-06,S2-06-B,assertiveness,0,Hints indirectly at the occasion rather than staying completely silent or speaking up directly.,high
+S2-06,S2-06-C,assertiveness,-1,Says nothing that evening and waits passively to see if the friend remembers on their own.,high
+S2-07,S2-07-A,financial_restraint,1,"Spends the voucher on everyday essentials to directly save ₹2,000 in future personal spending.",high
+S2-07,S2-07-B,financial_restraint,-1,Uses the voucher on an enjoyable discretionary splurge rather than offsetting necessary expenses.,high
+S2-07,S2-07-C,financial_restraint,1,"Converts the expiring voucher into ₹1,600 of cash savings rather than spending it on a discretionary item.",medium
+S2-08,S2-08-A,assertiveness,1,"Steps up openly in the group chat to summarize tasks, propose owners, and ask everyone to confirm.",high
+S2-08,S2-08-B,assertiveness,0,Speaks up to confirm only one's own task and deadline without taking charge of the rest of the group.,medium
+S2-08,S2-08-C,assertiveness,-1,Stays quiet and waits passively for another member to organize and communicate tasks.,high
+S2-08,S2-08-A,self_vs_others,-1,Takes on extra organizational work to coordinate responsibilities for the whole group.,high
+S2-08,S2-08-B,self_vs_others,1,Focuses strictly on confirming and completing one's own part rather than organizing others.,high
+S2-08,S2-08-C,self_vs_others,0,Stays uninvolved in group coordination without either volunteering to organize or carving out only one's own slice.,medium
+S2-09,S2-09-A,self_vs_others,1,Protects own peace by declining to get pulled into the friends' disagreement.,high
+S2-09,S2-09-B,self_vs_others,-1,Volunteers personal effort to mediate a joint discussion to help both friends resolve their dispute.,high
+S2-09,S2-09-C,self_vs_others,0,Listens and offers private backing to one side without stepping up to help reconcile both friends.,medium
+S2-09,S2-09-A,assertiveness,1,Speaks up openly to set a clear boundary with both friends that you will not get involved.,medium
+S2-09,S2-09-B,assertiveness,1,Acts openly by proposing a joint conversation with both friends as mediator.,high
+S2-09,S2-09-C,assertiveness,0,Listens to both accounts and privately supports one friend; this expresses a private view but does not clearly state it openly to both friends.,medium
+S2-10,S2-10-A,financial_restraint,-1,"Spends the full ₹4,000 upfront rental plus electricity charges for cooling.",high
+S2-10,S2-10-B,financial_restraint,1,Avoids the rental and extra electricity expense altogether by managing with the ceiling fan.,high
+S2-10,S2-10-C,financial_restraint,0,Pursues a cost-sharing middle ground by splitting the rental expense with a roommate or neighbour.,high
+S2-11,S2-11-A,risk_taking,-1,Follows the rulebook strictly by reporting immediately and waiting for instructions before touching the server.,high
+S2-11,S2-11-B,risk_taking,0,Follows immediate reporting rules while cautiously limiting action to approved diagnostic steps.,high
+S2-11,S2-11-C,risk_taking,1,"Delays mandatory immediate reporting to investigate independently first, risking a protocol violation.",high
+S2-11,S2-11-A,effort_discipline,-1,Waits passively for senior instructions rather than starting approved diagnostics immediately.,medium
+S2-11,S2-11-B,effort_discipline,1,Reports promptly and immediately puts in effort on approved diagnostic steps while awaiting a reply.,high
+S2-11,S2-11-C,effort_discipline,1,Takes immediate hands-on initiative to diagnose the outage using approved tools.,high
+S2-12,S2-12-A,risk_taking,-1,Avoids risking personal credibility by declining to refer someone whose past work was weak.,high
+S2-12,S2-12-B,risk_taking,0,Limits reputational risk with a transparent disclaimer while still forwarding the resume.,high
+S2-12,S2-12-C,risk_taking,1,Takes a reputational gamble by giving a positive referral without evidence that the classmate's work improved.,high
+S2-12,S2-12-A,self_vs_others,1,Protects own standing with the manager over helping the former classmate's application.,high
+S2-12,S2-12-B,self_vs_others,0,Balances passing along the classmate's resume with protecting own credibility through a neutral note.,high
+S2-12,S2-12-C,self_vs_others,-1,Prioritizes helping the former classmate land the role despite personal reputational risk.,high
+S2-13,S2-13-A,assertiveness,1,Raises a hand and speaks up openly during the seminar to correct the instructor.,high
+S2-13,S2-13-B,assertiveness,0,Stays silent during the public seminar but still shows the instructor the source face-to-face afterward.,medium
+S2-13,S2-13-C,assertiveness,0,"Does not interrupt the seminar but sends the source afterward through an appropriate channel; this is delayed, indirect correction rather than silence.",medium
+S2-14,S2-14-A,effort_discipline,-1,Eases off and pauses work for a 30-minute break before returning to the code module.,high
+S2-14,S2-14-B,effort_discipline,1,Pushes through mental fog immediately to grind out a rough first draft.,high
+S2-14,S2-14-C,effort_discipline,0,Steps back from the hard coding task temporarily while staying productive on a lighter task.,high
+S2-15,S2-15-A,assertiveness,1,Speaks up openly during the meeting to correct the misattribution immediately.,high
+S2-15,S2-15-B,assertiveness,0,Stays quiet in the meeting itself but still takes direct action afterward by emailing the manager.,medium
+S2-15,S2-15-C,assertiveness,0,"Thanks the manager, then addresses credit privately with the colleague and arranges recognition in a later project update; this is delayed and indirect action, not complete silence.",medium
+S2-16,S2-16-A,financial_restraint,1,Eats available home-cooked food instead of ordering out and saves the full cost of the meal.,high
+S2-16,S2-16-B,financial_restraint,-1,Spends the full amount to order the favourite meal online despite having food available at home.,high
+S2-16,S2-16-C,financial_restraint,0,Compromises financially by spending a capped lower budget on a smaller option alongside the food at home.,high
+S2-17,S2-17-A,self_vs_others,-1,Gives up personal Friday evening plans immediately to complete the supervisor's work request.,high
+S2-17,S2-17-B,self_vs_others,0,Protects Friday evening plans by leaving on time while still giving up Sunday afternoon to finish the company task.,medium
+S2-17,S2-17-C,self_vs_others,1,Prioritizes prior personal commitments upfront and limits work commitment strictly to the Monday morning deadline.,high
+S2-17,S2-17-A,assertiveness,-1,Stays late on Friday without voicing prior evening plans to the supervisor.,medium
+S2-17,S2-17-B,assertiveness,0,Leaves at the stated time and plans to complete the two-hour task on Sunday; the option does not say whether the prior commitment is explained to the supervisor.,medium
+S2-17,S2-17-C,assertiveness,1,Openly tells the supervisor about prior commitments while confirming the Monday morning deadline.,high
+S2-18,S2-18-A,assertiveness,0,Responds verbally with a light joke to redirect the moment without directly confronting the remark.,medium
+S2-18,S2-18-B,assertiveness,0,Stays quiet during the public function but still addresses the uncle privately afterward.,medium
+S2-18,S2-18-C,assertiveness,-1,Stays completely silent and lets the embarrassing remark go unaddressed.,high
+S2-18,S2-18-D,assertiveness,1,Speaks up firmly and directly in front of everyone despite potential tension.,high
+S2-19,S2-19-A,financial_restraint,1,Pays only ₹200 for own order rather than spending ₹500 on an equal split.,high
+S2-19,S2-19-B,financial_restraint,-1,Spends ₹500 on the equal split instead of the ₹200 actually ordered.,high
+S2-19,S2-19-C,financial_restraint,1,"Proposes itemized billing so everyone pays only for their own order, saving ₹300.",high
+S2-19,S2-19-D,financial_restraint,0,Pays the ₹500 upfront today while intending to recover the ₹300 difference later.,medium
+S2-19,S2-19-A,assertiveness,1,Speaks up directly to state a preference for paying only for one's own order.,high
+S2-19,S2-19-B,assertiveness,-1,Pays the equal share silently without objecting in order to avoid tension.,high
+S2-19,S2-19-C,assertiveness,1,Openly proposes calculating each person's individual order for the group.,high
+S2-19,S2-19-D,assertiveness,0,Goes along with the split in the moment but plans to raise the difference with friends later.,medium
+S2-20,S2-20-A,risk_taking,-1,"Researches independently until they understand enough to begin, reducing uncertainty before starting.",medium
+S2-20,S2-20-B,risk_taking,1,"Starts working immediately under vague instructions, accepting uncertainty and potential rework.",high
+S2-20,S2-20-C,risk_taking,-1,Reduces ambiguity cautiously by asking a colleague or classmate how they would approach the task.,medium
+S2-20,S2-20-D,risk_taking,-1,Minimizes uncertainty by preparing a preliminary plan and seeking official clarification before proceeding.,high
