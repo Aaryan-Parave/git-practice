@@ -5,7 +5,7 @@ try:
     connection = mysql.connector.connect(
         host = "localhost",
         user = "root",
-        password = "Rn@12345678",
+        password = "Enter the password",
         database = "employeedb"
     )
 
