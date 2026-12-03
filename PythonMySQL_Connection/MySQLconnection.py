@@ -5,7 +5,7 @@ try:
     connection = mysql.connector.connect(
         host = "localhost",
         user = "root",
-        password = "EnterYourPassword",
+        password = "Rn@12345678",
         database = "employeedb"
     )
 
@@ -13,15 +13,27 @@ try:
         cursor = connection.cursor()
         print("Connected to MySQL database")
 
-        insert_query = "Insert into employees(FirstName, LastName, Email, Salary, Gender, DepartmentID) value ('Amar','kondha','amar@gmail.com',58000,'M',3);"
-        cursor.execute(insert_query)
-        cursor.execute("SELECT * from employees")
-        for row in cursor:
+        # insert_query = """Insert into employees(FirstName, LastName, Email, Salary, Gender, DepartmentID) 
+        #                     values(%s, %s, %s, %s, %s, %s);"""
+        # values =[ ('Manish','samal','Manish@gmail.com',67000,'M',4),
+        #           ('Jitendra','bhuvan','Jitendra@gmail.com',58000,'M',3)]
+        # cursor.execute(insert_query, values)
+        # Update Employees set 
+
+        # Query to execute
+        query = """select e.employeeID, e.firstname, e.lastname,ep.projectid, p.projectname from employees e 
+                    join employee_project ep
+                    on e.employeeid = ep.employeeid
+                    join projects p on ep.projectid = p.projectid;
+                """
+
+        ## Printing Table 
+        cursor.execute(query)
+        result = cursor.fetchall()
+        for row in result:
             print(row)
-        
-        # cursor.execute("SELECT DATABASE()")
-        # record = cursor.fetchone()
-        # print("You're connected to database: ", record)
+
+        # connection.commit()          # Execute the Query in the MySQl
 except Error as e:
     print("Error Occured:", e)
 
