@@ -1,0 +1,34 @@
+{
+  "name": "Manmohan",
+  "isTall": true,
+  "hobbies": [
+    "eating",
+    "sleeping",
+    "traveling"
+  ],
+  "age": 8,
+  "address": {
+    "work": null,
+    "home": [
+      "India",
+      "Delhi"
+    ]
+  },
+  "friends": [
+    {
+      "name": "Samba",
+      "hobbies": [
+        "eating",
+        "sleeping",
+        "reading"
+      ]
+    },
+    {
+      "name": "Alok",
+      "hobbies": [
+        "running",
+        "swimming"
+      ]
+    }
+  ]
+}
