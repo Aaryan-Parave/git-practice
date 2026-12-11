@@ -1,0 +1,2 @@
+# Change the username and password to match your local MySQL/MariaDB setup.
+DATABASE_URL=mysql+pymysql://root:Password@localhost/university_db

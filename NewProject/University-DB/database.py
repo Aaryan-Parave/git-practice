@@ -10,7 +10,7 @@ load_dotenv()
 # and password. The university_db database must be created separately.
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "mysql+pymysql://root:password@localhost/university_db",
+    "mysql+pymysql://root:Password@localhost/university_db",
 )
 
 engine = create_engine(DATABASE_URL, pool_pre_ping=True)
