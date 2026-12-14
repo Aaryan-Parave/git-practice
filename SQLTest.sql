@@ -8,6 +8,7 @@ CREATE TABLE Departments
     DepartmentName VARCHAR(50) NOT NULL UNIQUE,
     Location VARCHAR(50)
 );
+SELECT * from employees;
 
 CREATE TABLE Employees
 (
@@ -131,5 +132,7 @@ select * from employees;
 -- SET SQL_SAFE_UPDATES = 0;
 
 #The Finance team frequently needs to retrieve employees working in a particular department. Create a stored procedure that accepts a Department ID as input.
-Call GetEmployeesFromDepartment(1)
+Call GetEmployeesFromDepartment(1);
 
+select * from employees
+order by FirstName;

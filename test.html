@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTMLtest</title>
+    <style>
+        body{
+            background-color: antiquewhite;
+        }
+        h2{
+            color: rgb(1, 1, 56);
+        }
+        .note{
+            color:rgb(23, 118, 122);
+        }
+        #special{
+            color:chocolate
+        }
+        *{
+            font-family: Helvetica;
+        }
+        .box{
+            width: 200px;
+            padding: 20px;
+            border: 5px solid rgb(89, 53, 0);
+            margin: 30px;
+            background-attachment: fixed;
+            background-color: azure;
+        }
+        .container{
+            display: flex;
+            gap: 20px;
+        }
+        .item{
+            background-color: burlywood;
+            padding: 20px;
+        }
+        @media (max-width: 760px){
+            .container{
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>First HTML file</h2>
+    <p class = "note">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eos quaerat soluta voluptas, tenetur, ut, error laborum ipsum vel mollitia dolores culpa! Facere vero, quis architecto tenetur ullam nesciunt illo reiciendis?</p>
+    <p id = "special"> This is an Id selector:</p>
+    <div class = "box">
+        Box Model Example
+    </div>
+    <div class = "container">
+        <div class = "item">B1 box</div>
+        <div class = "item">B2 bob</div>
+        <div class = "item">B3 bot</div>
+        <div class = "item">B4 bom</div>
+        <div class = "item">B5 bop</div>
+        <div class = "item">B6 bow</div>
+        <div class = "item">B7 boy</div>
+        <div class = "item">B8 boq</div>
+        <div class = "item">B9 bof</div>
+    </div>
+</body>
+</html>
