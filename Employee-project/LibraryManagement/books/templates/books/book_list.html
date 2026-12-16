@@ -1,0 +1,50 @@
+{% extends 'books/base.html' %}
+
+{% block content %}
+
+<a href="{% url 'book_add' %}"
+class="btn btn-success mb-3">
+Add Book
+</a>
+
+<table class="table table-bordered">
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Author</th>
+<th>Publisher</th>
+<th>year</th>
+<th>Actions</th>
+</tr>
+
+{% for bk in books %}
+
+<tr>
+<td>{{bk.id}}</td>
+<td>{{bk.name}}</td>
+<td>{{bk.author}}</td>
+<td>{{bk.publisher}}</td>
+<td>{{bk.year}}</td>
+
+<td>
+
+<a href="{% url 'book_edit' bk.id %}"
+class="btn btn-primary">
+Edit
+</a>
+
+<a href="{% url 'book_delete' bk.id %}"
+class="btn btn-danger">
+Delete
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}
