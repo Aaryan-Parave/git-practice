@@ -1,5 +1,10 @@
 asgiref==3.13.0
+dj-database-url>=2.3.0
 Django==6.1.4
+djangorestframework>=3.17.0
+psycopg[binary]>=3.2.0
+PyMySQL==1.2.4
 python-decouple==3.8
 sqlparse==0.6.1
 tzdata==2026.4
+whitenoise>=6.8.0

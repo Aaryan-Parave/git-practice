@@ -1,4 +1,6 @@
-echo "BUILD START"'
-python manage.py collectstatic --noinput
-python manage.py migrate
+#!/usr/bin/env bash
+set -e
+
+echo "BUILD START"
+python3 manage.py collectstatic --noinput
 echo "BUILD END"
