@@ -1,0 +1,12 @@
+{% extends 'menu/base.html' %}
+
+{% block content %}
+<h4 class="mb-3">{% if object %}Edit Menu Item{% else %}Add Menu Item{% endif %}</h4>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-success">Save</button>
+    <a href="{% url 'item_list' %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}
